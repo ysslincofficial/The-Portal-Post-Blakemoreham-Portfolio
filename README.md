@@ -42,3 +42,7 @@ The portfolio adapts for desktop and mobile screens. Expand the `<details>` sect
 Project and portfolio by **Marguerite Apôtre** for **Your Sweet Spot Life Inc.**
 
 © Marguerite Apôtre · Original project artwork and selected research references.
+
+## License and source terms
+
+No repository-wide license has been declared for this portfolio. Do not assume the screenplay, text, artwork, HTML, or research selections may be reused or redistributed without permission from their respective rights holders. Third-party images and referenced materials remain subject to their own terms. The MIT licenses for S.T.A.R.Tbox and Hydro Lodge do not apply to this repository.
