@@ -43,6 +43,10 @@ Project and portfolio by **Marguerite Apôtre** for **Your Sweet Spot Life Inc.*
 
 © Marguerite Apôtre · Original project artwork and selected research references.
 
+## Support this work
+
+Support the development of YSSL projects through [GitHub Sponsors](https://github.com/sponsors/ysslincofficial).
+
 ## License
 
 The original screenplay materials, text, HTML, styles, and other original portfolio materials authored for YSSL and included in this repository are released under the [MIT License](LICENSE). MIT covers the original project materials; any external material linked from the portfolio or added later remains subject to its applicable source terms and attribution requirements.
