@@ -22,7 +22,7 @@ The project includes a 159-page screenplay, an established historical setting, d
 Development continues through the expansion and refinement of the narrative world, further historical research, character and story development, and visual interpretation. The direction is toward preparing Blakemoreham as original intellectual property for multimedia adaptation and production, while continuing to develop the creative and analytical methods demonstrated through the project.
 
 ## Licensing
-Original Portal Post materials owned by or authorized for licensing by YSSL Inc. are governed by their applicable project licenses. Third-party materials remain subject to their respective terms.
+Original narrative development materials owned by or authorized for licensing by YSSL Inc. are governed by the [MIT License](LICENSE). This licensing applies to the repository materials and does not transfer ownership of the underlying story IP or grant automatic rights to future film, television, or other multimedia adaptations. Third-party materials remain subject to their respective terms.
 
 ## Support
 Support helps advance creative development, multimedia production, product development, and Canadian supply-chain and regional economic research. [Support YSSL Inc. on GitHub Sponsors](https://github.com/sponsors/ysslincofficial) or contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
