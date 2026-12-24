@@ -1,6 +1,6 @@
 # Blakemoreham — Creative Development Portfolio
 
-A static portfolio documenting the development of **Blakemoreham**, an original historical screenplay and interconnected narrative world set principally in the 1870s near Tavistock, Devon.
+A static, single-page HTML portfolio documenting the development of **Blakemoreham**, an original historical screenplay and interconnected narrative world set principally in the 1870s near Tavistock, Devon. It documents the creative process rather than providing a complete multimedia production; referenced image assets are not tracked in this repository.
 
 The portfolio presents the creative process from the originating narrative question through historical research, visual experimentation, structural development, and the emergence of a transferable analytical methodology.
 
@@ -45,7 +45,7 @@ Project and portfolio by **Marguerite Apôtre** for **Your Sweet Spot Life Inc.*
 
 ## What support enables
 
-Support helps continue the historical research, writing, and visual development behind Blakemoreham, and supports careful exploration of future multimedia adaptation. We share process and experiments while the creative work is in development.
+Support helps continue Blakemoreham's historical research, writing, and visual development, and explore potential multimedia adaptation. This repository contains a static HTML portfolio; referenced image assets are not currently tracked here.
 
 We share what is working, what remains experimental, and what we are working toward.
 
