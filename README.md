@@ -1,55 +1,28 @@
-# Blakemoreham — Creative Development Portfolio
+# Overview
+Blakemoreham is an original historical screenplay and interconnected narrative world set principally in the 1870s near Tavistock, Devon. This portfolio documents the development of the original story, its characters and setting, the historical research and visual exploration behind it, and the wider world that emerged through the creative process.
 
-A static, single-page HTML portfolio documenting the development of **Blakemoreham**, an original historical screenplay and interconnected narrative world set principally in the 1870s near Tavistock, Devon. It documents the creative process rather than providing a complete multimedia production; referenced image assets are not tracked in this repository.
+## Purpose
+This portfolio demonstrates how an originating narrative question can develop into an interconnected historical world. It documents the relationship between writing, historical research, visual experimentation, character development, and narrative structure, providing an example of how creative work can be investigated, developed, and organized.
 
-The portfolio presents the creative process from the originating narrative question through historical research, visual experimentation, structural development, and the emergence of a transferable analytical methodology.
+## Relationship to Other Projects and the General Company
+Blakemoreham is an original creative property developed under The Portal Post, YSSL Inc.'s initiative for original intellectual property and creative production. The project is an example of the creative work that the wider ecosystem YSSL is building around its projects is intended to support, connecting creative development with the structures and capabilities needed to bring original work toward production.
 
-## Highlights
+## Repository Contents
+The Portal Post is supported by related project repositories that document its creative work and supporting research. The following repositories provide access to the wider initiative:
+- **[The Portal Post](https://github.com/ysslincofficial/The-Portal-Post):** Central project overview and development direction.
+- **[Supply Research](https://github.com/ysslincofficial/The-Portal-Post-Supply-Research):** Canadian supply-chain and regional economic research, including R Markdown source reports and rendered HTML reports.
 
-- **Narrative origin:** An inquiry into marriage, freedom, primogeniture, and female independence.
-- **Creative process:** A visual pathway connecting writing, research, character development, and world building.
-- **Historical visual research:** Clothing, hair, colour, posture, occupations, settings, and period context.
-- **Narrative infrastructure:** Chronology, genealogy, characters, locations, scenes, and manuscripts.
-- **Methodological framework:** A system based on evidence, relational analysis, contextual investigation, and narrative continuity.
-- **Generational story:** The ideas established by the original characters continue across later generations.
-- **Interactive presentation:** Responsive layouts, expandable reference galleries, and image previews.
+## Using the Portfolio
+Open `Blakemoreham Portfolio.html` directly in a browser as a reference guide to developing a story of this nature, from the originating narrative question through historical research, character development, visual exploration, and the organization of an interconnected story world. Alternatively, upload the file to an AI tool to examine the development process, explore the relationships between its different stages, and use the portfolio as a reference when researching and developing another creative project.
 
-## Project file
+## Development Status
+The project includes a 159-page screenplay, an established historical setting, developed characters and relationships across generations, and extensive supporting narrative structure. Its development includes research into the social, legal, economic, and material conditions of the period, alongside visual investigation of clothing, environments, occupations, and character expression. Chronologies, genealogies, character and location registers, scene organization, and related materials support the interconnected narrative world. The portfolio presents selected aspects of this work; the complete manuscripts and research files are maintained separately.
 
-The portfolio is contained in `Blakemoreham Portfolio.html`.
+## Development Direction
+Development continues through the expansion and refinement of the narrative world, further historical research, character and story development, and visual interpretation. The direction is toward preparing Blakemoreham as original intellectual property for multimedia adaptation and production, while continuing to develop the creative and analytical methods demonstrated through the project.
 
-Open it directly in a browser, or serve the repository locally:
+## Licensing
+Original Portal Post materials owned by or authorized for licensing by YSSL Inc. are governed by their applicable project licenses. Third-party materials remain subject to their respective terms.
 
-```bash
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000/Blakemoreham%20Portfolio.html`.
-
-## Structure and image assets
-
-- `Blakemoreham Portfolio.html` — Markup, styles, and lightweight image-preview behavior.
-- The HTML references relative paths under `images/*.webp`; those image files are not currently tracked in this repository. The HTML may therefore show missing image slots unless the assets are supplied separately.
-
-The HTML contains a link to a DeviantArt gallery. A link to material hosted elsewhere does not itself grant a license to that external material. Before copying external images into this repository, confirm that they are yours or that you have permission to license them under MIT, and retain any required source credits.
-
-## Viewing
-
-The portfolio is designed for desktop and mobile screens. Expand the `<details>` sections for additional galleries and select an image to open its larger preview when the referenced assets are available.
-
-## Credits
-
-Project and portfolio by **Marguerite Apôtre** for **Your Sweet Spot Life Inc.**
-
-© Marguerite Apôtre · Original project artwork and selected research references.
-
-## What support enables
-
-Support helps continue Blakemoreham's historical research, writing, and visual development, and explore potential multimedia adaptation. This repository contains a static HTML portfolio; referenced image assets are not currently tracked here.
-
-We share what is working, what remains experimental, and what we are working toward.
-
-**[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support our company-level work. For partnership inquiries or other support arrangements, contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
-## License
-
-The original screenplay materials, text, HTML, styles, and other original portfolio materials authored for YSSL and included in this repository are released under the [MIT License](LICENSE). MIT covers the original project materials; any external material linked from the portfolio or added later remains subject to its applicable source terms and attribution requirements.
+## Support
+Support helps advance creative development, multimedia production, product development, and Canadian supply-chain and regional economic research. [Support YSSL Inc. on GitHub Sponsors](https://github.com/sponsors/ysslincofficial) or contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
